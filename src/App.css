@@ -1,0 +1,73 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #ffeef8;      /* soft baby pink */
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.heading {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #d63384;                 /* dark pink */
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 45%;
+  margin-right: 10px;
+  border: 2px solid #ffaad1;
+  border-radius: 10px;
+  font-size: 15px;
+  background-color: #fff5fa;      /* very light pink */
+}
+
+button {
+  padding: 10px 18px;
+  background-color: #ff69b4;      /* hot pink button */
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #d63384;
+}
+
+.book-list {
+  margin-top: 20px;
+}
+
+.book-card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-left: 5px solid #ff69b4;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.book-card h3 {
+  margin: 0;
+  color: #d63384;
+}
+
+.book-card p {
+  margin: 5px 0 0;
+  color: #555;
+}
